@@ -1,0 +1,37 @@
+{
+  "name": "ai-media-label",
+  "version": "0.1.0",
+  "description": "Generate and validate AI-generated content labels for short-form video and ad creatives.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "tsx --test test/label.test.ts"
+  },
+  "keywords": [
+    "ai-generated",
+    "content-label",
+    "aigc",
+    "short-video",
+    "compliance"
+  ],
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
